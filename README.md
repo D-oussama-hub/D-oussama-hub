@@ -1,29 +1,83 @@
-<h1 align="center"><mark><u>Hi 👋, I'm D.Oussama</u></mark></h1>
+<div align="center">
 
-<p>
-  I'm Daboub Osama, a software engineering student in Houari-Boumediene University of Science and Technology (USTHB). I'm passionate about continuous development and learning the fundamentals of software engineering.<br>
-I'm currently learning JavaScript frameworks and striving to master the technologies that shape modern web development. My involvement in the GitHub community highlights my interest in sharing and collaborating in the field of software engineering.
-</p>
+<!-- Remplace par ta bannière pixel-art (upload l'image dans le repo, ex: banner.png) -->
+<img src="./banner.png" alt="Bannière Oussama" width="100%" />
 
+<sub>La fenêtre montre la météo d'Alger en direct. Le moniteur affiche mes derniers commits ; l'étagère contient un livre pour chaque langage que j'écris.</sub>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=d-oussama-hub&label=Profile%20views&color=0e75b6&style=flat" alt="d-oussama-hub" /> </p>
+</div>
 
-- current project **no project**
+---
 
-- 💬 Ask me about **How can i help you**
+## > ABOUT
 
-- 📫 How to reach me **oussamadeboub3030@gmail.com**
+<img align="right" src="https://github.com/d-oussama-hub.png" width="110" alt="Oussama" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.facebook.com/profile.php?id=100083030432673" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="oussama deboub" height="30" width="40" /></a>
-<a href="https://www.instagram.com/____.osama.__?igsh=MTQ2eGVqNm51OGtnaQ=="><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="________.osama.___" height="30" width="40" /></a>
-<a href="https://discord.gg/yuvKgzVx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="1155147328446009355" height="30" width="40" /></a>
-</p>
+# OUSSAMA
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Développeur Java.** Je travaille actuellement sur **Sokobanpuzzel**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=d-oussama-hub&show_icons=true&locale=en" alt="d-oussama-hub" /></p>
+📍 Alger · 👥 4 followers · 📦 9 dépôts · ⭐ 0 en favoris
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=d-oussama-hub&" alt="d-oussama-hub" /></p>
+<br clear="right"/>
+
+---
+
+## > STATS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=d-oussama-hub&show_icons=true&theme=dark&hide_border=true&bg_color=0d1f1a&title_color=4ade80&icon_color=4ade80&text_color=a7f3d0" alt="Stats GitHub" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=d-oussama-hub&theme=dark&hide_border=true&background=0d1f1a&stroke=4ade80&ring=4ade80&fire=4ade80&currStreakLabel=a7f3d0" alt="Streak" />
+
+</div>
+
+---
+
+## > PROJECTS
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/d-oussama-hub/Login-interactive-page">Login-interactive-page</a></h3>
+      <p>A project in progress.</p>
+      <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=black" />
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/d-oussama-hub/Sokobanpuzzel">Sokobanpuzzel</a></h3>
+      <p>A project in progress.</p>
+      <img src="https://img.shields.io/badge/Python-3776ab?style=flat&logo=python&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/d-oussama-hub/Car_Showroom_project">Car_Showroom_project</a></h3>
+      <p>A project in progress.</p>
+      <img src="https://img.shields.io/badge/Java-ed8b00?style=flat&logo=openjdk&logoColor=white" />
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/d-oussama-hub/my-profile">my-profile</a></h3>
+      <p>A project in progress.</p>
+      <img src="https://img.shields.io/badge/HTML-e34f26?style=flat&logo=html5&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## > ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=d-oussama-hub&theme=github-compact&hide_border=true&bg_color=0d1f1a&color=4ade80&line=4ade80&point=ffffff" alt="Graphique d'activité" />
+
+</div>
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-d--oussama--hub-4ade80?style=for-the-badge&logo=github&logoColor=black)](https://github.com/d-oussama-hub)
+
+</div>
