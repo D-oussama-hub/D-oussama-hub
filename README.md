@@ -28,7 +28,7 @@ I'm currently learning **JavaScript frameworks** and striving to master the tech
 ### 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,css,git,html,java,js,linux,mysql,oracle,php,python" alt="Languages and tools" />
+  <img src="https://skillicons.dev/icons?i=c,css,git,html,java,js,linux,mysql,php,python" alt="Languages and tools" />
 </p>
 
 ### 📊 GitHub Stats
